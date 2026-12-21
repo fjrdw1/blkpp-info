@@ -1,10 +1,10 @@
 ﻿const daftarGedung = [
     {
-        "nama":  "Gazebo Blk Update",
+        "nama":  "Gazebo BLK",
         "url":  "models/Gazebo%20blk%20update.glb"
     },
     {
-        "nama":  "GUDANG BELAKANG KANTOR BLKPP 1",
+        "nama":  "Gudang Belakang Kantor BLKPP 1",
         "url":  "models/GUDANG%20BELAKANG%20KANTOR%20BLKPP%201.glb"
     },
     {
@@ -12,7 +12,7 @@
         "url":  "models/Gudang%20Belakang%20kantor%20BLKPP.glb"
     },
     {
-        "nama":  "Gudang Blk",
+        "nama":  "Gudang BLK",
         "url":  "models/Gudang%20Blk.glb"
     },
     {
@@ -24,7 +24,7 @@
         "url":  "models/Kompleks%20workshop%20depan%20kanan%20.glb"
     },
     {
-        "nama":  "KOMPLEKS WORKSHOP",
+        "nama":  "Kompleks Workshop",
         "url":  "models/KOMPLEKS%20WORKSHOP.glb"
     },
     {
@@ -32,12 +32,12 @@
         "url":  "models/Lapangan%20BLKPP.glb"
     },
     {
-        "nama":  "Musholla Blk",
-        "url":  "models/Musholla%20Blk.glb"
+        "nama":  "Musholla BLK",
+        "url":  "models/Musholla%20BLK.glb"
     },
     {
-        "nama":  "Pos Blk",
-        "url":  "models/Pos%20Blk.glb"
+        "nama":  "Pos BLK",
+        "url":  "models/Pos%20BLK.glb"
     },
     {
         "nama":  "Workshop Las",
@@ -48,7 +48,7 @@
         "url":  "models/Workshop%20Tengah%20BLKPP.glb"
     },
     {
-        "nama":  "Workshop Tik",
-        "url":  "models/Workshop%20Tik.glb"
+        "nama":  "Workshop TIK",
+        "url":  "models/Workshop%20TIK.glb"
     }
 ];
