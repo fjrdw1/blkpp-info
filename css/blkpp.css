@@ -416,4 +416,122 @@ html, body {
     }
 }
 
+@media (max-width: 900px), (orientation: portrait) {
+    .layar-kiosk {
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        user-select: auto;
+    }
+
+    .header-kantor {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 16px;
+    }
+
+    .judul-kantor small {
+        font-size: 11px;
+    }
+
+    .judul-kantor h1 {
+        font-size: 16px;
+        line-height: 1.3;
+    }
+
+    .judul-kantor p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .info-waktu {
+        box-sizing: border-box;
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+        padding-left: 0;
+        padding-top: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        text-align: left;
+    }
+
+    .info-waktu .jam {
+        font-size: 16px;
+    }
+
+    .info-waktu .tanggal {
+        font-size: 12px;
+        margin-top: 0;
+    }
+
+    .area-konten {
+        flex: none;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 14px;
+        padding: 12px 14px;
+    }
+
+    .kotak-bagian {
+        min-width: 0;
+        padding: 14px;
+        overflow: hidden;
+    }
+
+    .judul-baris {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .wadah-viewer {
+        flex: none;
+        height: 44vh;
+        min-height: 290px;
+        max-height: 580px;
+    }
+
+    .baris-arah {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .btn-putar {
+        grid-column: span 4;
+    }
+
+    .baris-sudut {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .baris-tab {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .btn-tab {
+        min-height: 44px;
+        font-size: 13px;
+    }
+
+    .isi-tab {
+        overflow-y: visible;
+        padding-right: 0;
+    }
+
+    .konten-tab {
+        font-size: 14px;
+    }
+
+    .footer-kantor {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px 16px;
+        text-align: center;
+    }
+}
+
 }
