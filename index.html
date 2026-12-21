@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi UPTD BLKPP Tanjungpinang</title>
+    <link rel="stylesheet" href="css/blkpp.css">
+    <script type="module" src="js/model-viewer.min.js"></script>
+</head>
+<body class="layar-kiosk" oncontextmenu="return false;">
+    <header class="header-kantor">
+        <div class="judul-kantor">
+            <small>PEMERINTAH PROVINSI KEPULAUAN RIAU - DINAS TENAGA KERJA DAN TRANSMIGRASI</small>
+            <h1>UPTD BALAI LATIHAN KERJA DAN PENGEMBANGAN PRODUKTIVITAS</h1>
+            <p>Jl. D.I. Panjaitan KM. 8 Atas No. 12, Batu IX, Tanjungpinang Timur | Telp. (0771) 440441</p>
+        </div>
+        <div class="info-waktu">
+            <div class="jam" id="jamDigital">00:00:00</div>
+            <div class="tanggal" id="tanggalHariIni">Memuat tanggal...</div>
+        </div>
+    </header>
+
+    <main class="area-konten">
+        <section class="kotak-bagian">
+            <div class="judul-baris">
+                <h2 class="judul-bagian">Model 3D Bangunan<span id="namaGedungAktif"></span></h2>
+                <span class="petunjuk-3d">Geser layar atau gunakan tombol arah</span>
+            </div>
+
+            <div class="baris-gedung" id="barisGedung"></div>
+
+            <div class="wadah-viewer">
+                <model-viewer
+                    id="viewerGedung"
+                    alt="Model 3D Gedung UPTD BLKPP Tanjungpinang"
+                    camera-controls
+                    auto-rotate
+                    auto-rotate-delay="2000"
+                    rotation-per-second="15deg"
+                    camera-orbit="35deg 70deg auto"
+                    shadow-intensity="1"
+                    exposure="1"
+                    touch-action="none">
+                </model-viewer>
+                <div class="kotak-kosong-3d" id="kotakKosong3d" style="display: none;">
+                    <strong>Area Model Bangunan 3D Siap Digunakan</strong>
+                    <p>Salin file .glb ke folder models lalu jalankan ulang perintah pembuat js/daftar-model.js di PowerShell.</p>
+                    <div class="badge-path">models/*.glb</div>
+                </div>
+            </div>
+
+            <div class="baris-arah">
+                <button type="button" class="btn-kamera" onclick="geserKamera('kiri')">Kiri</button>
+                <button type="button" class="btn-kamera" onclick="geserKamera('kanan')">Kanan</button>
+                <button type="button" class="btn-kamera" onclick="geserKamera('atas')">Atas</button>
+                <button type="button" class="btn-kamera" onclick="geserKamera('bawah')">Bawah</button>
+                <button type="button" class="btn-kamera btn-putar aktif" id="btnPutar" onclick="togglePutarOtomatis()">Putar: Aktif</button>
+            </div>
+
+            <div class="baris-sudut">
+                <button type="button" class="btn-kamera btn-sudut aktif" id="btnSudutAwal" onclick="aturSudut('35deg 70deg auto', this)">Sudut Awal</button>
+                <button type="button" class="btn-kamera btn-sudut" onclick="aturSudut('0deg 78deg auto', this)">Tampak Depan</button>
+                <button type="button" class="btn-kamera btn-sudut" onclick="aturSudut('90deg 75deg auto', this)">Tampak Samping</button>
+                <button type="button" class="btn-kamera btn-sudut" onclick="aturSudut('0deg 10deg auto', this)">Tampak Atas</button>
+            </div>
+        </section>
+
+        <section class="kotak-bagian">
+            <div class="judul-baris">
+                <h2 class="judul-bagian">Informasi Tempat BLKPP</h2>
+            </div>
+
+            <div class="baris-tab">
+                <button type="button" class="btn-tab aktif" id="btnTabProfil" onclick="bukaTab('tabProfil', this)">Profil</button>
+                <button type="button" class="btn-tab" onclick="bukaTab('tabLokasi', this)">Lokasi</button>
+                <button type="button" class="btn-tab" onclick="bukaTab('tabKejuruan', this)">Kejuruan</button>
+                <button type="button" class="btn-tab" onclick="bukaTab('tabFasilitas', this)">Fasilitas</button>
+            </div>
+
+            <div class="isi-tab">
+                <div id="tabProfil" class="konten-tab aktif">
+                    <h3>UPTD BLKPP Tanjungpinang</h3>
+                    <p>UPTD Balai Latihan Kerja dan Pengembangan Produktivitas berada di bawah Dinas Tenaga Kerja dan Transmigrasi Provinsi Kepulauan Riau.</p>
+                    <p>Balai ini menyelenggarakan pelatihan kerja vokasi gratis, layanan uji kompetensi serta sertifikasi BNSP, dan layanan inklusi SiPGEDSI bagi masyarakat.</p>
+                    <div class="kotak-info">
+                        <strong>Biaya Pelatihan</strong>
+                        Seluruh program pelatihan vokasi pemerintah tidak memungut biaya.
+                    </div>
+                    <div class="kotak-info">
+                        <strong>Pendaftaran Daring</strong>
+                        Portal SIAPkerja Kemnaker dan disnakertrans.kepriprov.go.id.
+                    </div>
+                </div>
+
+                <div id="tabLokasi" class="konten-tab">
+                    <h3>Alamat, Jam Buka, dan Kontak</h3>
+                    <div class="kotak-info">
+                        <strong>Alamat Lengkap</strong>
+                        Jl. D.I. Panjaitan KM. 8 Atas No. 12, Kelurahan Batu IX, Kecamatan Tanjungpinang Timur, Kota Tanjungpinang.
+                    </div>
+                    <div class="kotak-info">
+                        <strong>Jam Pelayanan Kantor</strong>
+                        Senin sampai Kamis: 08.00 - 16.00 WIB<br>
+                        Jumat: 08.00 - 16.30 WIB
+                    </div>
+                    <div class="kotak-info">
+                        <strong>Telepon Kantor</strong>
+                        (0771) 440441
+                    </div>
+                    <div class="kotak-info">
+                        <strong>Situs Resmi</strong>
+                        disnakertrans.kepriprov.go.id
+                    </div>
+                </div>
+
+                <div id="tabKejuruan" class="konten-tab">
+                    <h3>Daftar Kejuruan Pelatihan Aktif</h3>
+                    <table class="tabel-data">
+                        <thead>
+                            <tr>
+                                <th>Nama Kejuruan</th>
+                                <th>Durasi</th>
+                                <th>Kuota</th>
+                            </tr>
+                        </thead>
+                        <tbody id="isiTabelKejuruan">
+                            <tr>
+                                <td>Nama Kejuruan dari Seeder</td>
+                                <td>30 Hari</td>
+                                <td>16 Peserta</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="tabFasilitas" class="konten-tab">
+                    <h3>Syarat Pendaftaran dan Fasilitas Peserta</h3>
+                    <div class="kotak-info">
+                        <strong>Syarat Umum Pendaftaran</strong>
+                        <ul class="daftar-poin">
+                            <li>Warga Negara Indonesia berusia minimal 17 tahun dengan KTP</li>
+                            <li>Lulusan SMA atau SMK sederajat</li>
+                            <li>Memiliki akun SIAPkerja</li>
+                            <li>Terbuka bagi penyandang disabilitas melalui layanan SiPGEDSI</li>
+                        </ul>
+                    </div>
+                    <div class="kotak-info">
+                        <strong>Fasilitas Selama Pelatihan</strong>
+                        <ul class="daftar-poin">
+                            <li>Bebas biaya pelatihan dan perlengkapan praktik</li>
+                            <li>Makan siang dan bantuan uang transport</li>
+                            <li>Perlindungan BPJS Ketenagakerjaan</li>
+                            <li>Sertifikat pelatihan dan sertifikat kompetensi BNSP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-kantor">
+        <span>Pusat Informasi UPTD BLKPP Tanjungpinang</span>
+        <span>Dinas Tenaga Kerja dan Transmigrasi Provinsi Kepulauan Riau</span>
+    </footer>
+
+    <script src="js/daftar-model.js"></script>
+    <script src="js/blkpp-info.js"></script>
+</body>
+</html>
