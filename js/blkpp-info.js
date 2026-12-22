@@ -155,6 +155,60 @@ function resetTimerDiam() {
 ['click', 'touchstart', 'pointerdown'].forEach(eventName => {
     document.addEventListener(eventName, resetTimerDiam, { passive: true });
 });
+const daftarKejuruan = [
+    {
+        nama: "Practical Office Advance",
+        durasi: "24 Hari",
+        peserta: "16 Peserta"
+    },
+    {
+        nama: "Service Sepeda Motor Injeksi",
+        durasi: "28 Hari",
+        peserta: "16 Peserta"
+    },
+    {
+        nama: "Teknisi AC Residential",
+        durasi: "26 Hari",
+        peserta: "16 Peserta"
+    },
+    {
+        nama: "Teknisi Audio Video",
+        durasi: "26 Hari",
+        peserta: "16 Peserta"
+    },
+    {
+        nama: "Pemasangan Instalasi Otomasi Listrik Industri",
+        durasi: "34 Hari",
+        peserta: "16 Peserta"
+    }
+];
+
+function muatDaftarKejuruan() {
+    const tbody = document.getElementById("isiTabelKejuruan");
+    if (!tbody) return;
+
+    tbody.innerHTML = "";
+
+    for (let i = 0; i < daftarKejuruan.length; i++) {
+        const item = daftarKejuruan[i];
+        const tr = document.createElement("tr");
+
+        const tdNama = document.createElement("td");
+        tdNama.textContent = item.nama;
+
+        const tdDurasi = document.createElement("td");
+        tdDurasi.textContent = item.durasi;
+
+        const tdPeserta = document.createElement("td");
+        tdPeserta.textContent = item.peserta;
+
+        tr.appendChild(tdNama);
+        tr.appendChild(tdDurasi);
+        tr.appendChild(tdPeserta);
+        tbody.appendChild(tr);
+    }
+}
 
 muatDaftarGedung();
+muatDaftarKejuruan();
 resetTimerDiam();
