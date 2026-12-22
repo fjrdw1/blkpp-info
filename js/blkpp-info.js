@@ -195,6 +195,21 @@ const daftarKejuruan = [
         nama: "Penjahitan",
         durasi: "-",
         peserta: "-"
+    },
+    {
+        nama: "Tata Rias Kecantikan",
+        durasi: "-",
+        peserta: "-"
+    },
+    {
+        nama: "Roti dan Kue",
+        durasi: "-",
+        peserta: "-"
+    },
+    {
+        nama: "Barista",
+        durasi: "-",
+        peserta: "-"
     }
 ];
 
