@@ -158,28 +158,43 @@ function resetTimerDiam() {
 const daftarKejuruan = [
     {
         nama: "Practical Office Advance",
-        durasi: "24 Hari",
-        peserta: "16 Peserta"
+        durasi: "-",
+        peserta: "-"
     },
     {
         nama: "Service Sepeda Motor Injeksi",
-        durasi: "28 Hari",
-        peserta: "16 Peserta"
+        durasi: "-",
+        peserta: "-"
     },
     {
         nama: "Teknisi AC Residential",
-        durasi: "26 Hari",
-        peserta: "16 Peserta"
+        durasi: "-",
+        peserta: "-"
     },
     {
         nama: "Teknisi Audio Video",
-        durasi: "26 Hari",
-        peserta: "16 Peserta"
+        durasi: "-",
+        peserta: "-"
     },
     {
         nama: "Pemasangan Instalasi Otomasi Listrik Industri",
-        durasi: "34 Hari",
-        peserta: "16 Peserta"
+        durasi: "-",
+        peserta: "-"
+    },
+    {
+        nama: "Pengoperasian dan Pemeliharaan Mesin Bubut",
+        durasi: "-",
+        peserta: "-"
+    },
+    {
+        nama: "Pengelasan",
+        durasi: "-",
+        peserta: "-"
+    },
+    {
+        nama: "Penjahitan",
+        durasi: "-",
+        peserta: "-"
     }
 ];
 
